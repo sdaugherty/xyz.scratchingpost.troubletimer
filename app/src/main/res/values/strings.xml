@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Trouble Timer</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Triple Trouble</string>
+    <string name="nav_header_subtitle">World Boss Timer</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_husk">Husk Tracker</string>
+    <string name="menu_keg">Keg Tracker</string>
+    <string name="menu_combined">Cobalt Commblock</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="husk_timer_button_idle">START HUSK</string>
+    <string name="husk_timer_reset">CLEAR</string>
+    <string name="husk_mode_cobalt">Cobalt (80s)</string>
+    <string name="husk_mode_other">Crimson/Amber (90s)</string>
+
+    <string name="keg_start_run">Start Run</string>
+    <string name="keg_finish_run">Finish Run</string>
+    <string name="keg_mark_keg">Mark Keg</string>
+    <string name="keg_clear">Clear</string>
+
+    <string name="keg_next_despawn">Next: %1$ds</string>
+    <string name="keg_all_clear">Clear: %1$s</string>
+    <string name="keg_next_despawn_empty">Next: --</string>
+    <string name="keg_all_clear_empty">Clear: --</string>
+
+    <string name="fab_content_description">Reset timers</string>
+
+    <!-- Placeholder strings for template files not yet removed -->
+    <string name="menu_transform">Transform</string>
+    <string name="menu_reflow">Reflow</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="lorem_ipsum_title">Lorem Ipsum</string>
+    <string name="lorem_ipsum">Lorem Ipsum placeholder text.</string>
+    <string name="image_view_item_transform_content_description">Item Image</string>
+</resources>

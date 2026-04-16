@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_husk">
+
+    <fragment
+        android:id="@+id/nav_husk"
+        android:name="xyz.scratchingpost.troubletimer.ui.husk.HuskFragment"
+        android:label="@string/menu_husk"
+        tools:layout="@layout/fragment_husk" />
+
+    <fragment
+        android:id="@+id/nav_keg"
+        android:name="xyz.scratchingpost.troubletimer.ui.keg.KegFragment"
+        android:label="@string/menu_keg"
+        tools:layout="@layout/fragment_keg" />
+
+    <fragment
+        android:id="@+id/nav_combined"
+        android:name="xyz.scratchingpost.troubletimer.ui.combined.CombinedFragment"
+        android:label="@string/menu_combined"
+        tools:layout="@layout/fragment_combined" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="xyz.scratchingpost.troubletimer.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings"
+        tools:layout="@layout/fragment_settings" />
+</navigation>
